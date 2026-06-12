@@ -1,0 +1,6 @@
+# macOS system files / macOS-Systemdateien
+.DS_Store
+
+# Backup archive of the site itself, no need in the repo
+# Backup-Archiv der Seite selbst, wird im Repo nicht gebraucht
+website-backup.zip

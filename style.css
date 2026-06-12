@@ -1,0 +1,20 @@
+/* Simple recipe page styling / Einfaches Styling für die Rezeptseite */
+body {
+  font-family: Georgia, serif;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #fdf6ee;
+  color: #3b2f2a;
+}
+header { text-align: center; }
+.logo { width: 96px; }
+h1 { color: #8b4a2f; }
+article {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 16px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+footer { text-align: center; color: #8b7d74; }
